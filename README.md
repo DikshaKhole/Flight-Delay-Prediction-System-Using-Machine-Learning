@@ -8,15 +8,6 @@ The project includes data preprocessing, exploratory data analysis, feature engi
 
 The deployed application allows users to enter flight-related details and receive a real-time delay prediction.
 
----
-
-##  Live Demo
-
-Streamlit Application:
-
-https://flight-delay-prediction-system-using-machine-learning-a2bqwaco.streamlit.app/
-
----
 
 ## Objectives
 
